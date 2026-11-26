@@ -36,3 +36,8 @@ Công cụ miễn phí chạy trực tiếp trên Windows giúp bạn kiểm tra
 *Phát triển phi thương mại bởi **Ketxu's Tools** nhằm hỗ trợ cộng đồng nâng cao an toàn thông tin cá nhân.*
 
 ## Link quét check VirusTotal : https://www.virustotal.com/gui/file/66d37c2eaaa4d68084a6c025feb9b141fa81841d3bf093405af37adbd9f8a5ac?nocache=1
+
+<img width="1502" height="985" alt="image" src="https://github.com/user-attachments/assets/0d5b9ff4-a2f3-4cf2-acf6-36ced3c3478f" />
+<img width="1502" height="985" alt="image" src="https://github.com/user-attachments/assets/091fa9dd-7379-4017-adc8-f33278af911d" />
+
+
