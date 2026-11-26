@@ -6,7 +6,7 @@ Công cụ miễn phí chạy trực tiếp trên Windows giúp bạn kiểm tra
 
 ## 📥 Tải về và sử dụng
 
-👉 **[BẤM VÀO ĐÂY ĐỂ TẢI BẢN MỚI NHẤT](https://github.com/<Username_cua_ban>/Ketxu-BreachChecker/releases/latest)**
+👉 **[BẤM VÀO ĐÂY ĐỂ TẢI BẢN MỚI NHẤT](https://github.com/kysumeo/Ketxu-BreachChecker/releases/latest)**
 
 1. Tại trang tải về, kéo xuống mục **Assets** và bấm vào file `.zip` (hoặc `.exe`) để tải về máy.
 2. Giải nén (nếu là file `.zip`) và **bấm đúp vào file `.exe`** để chạy trực tiếp — **không cần cài đặt**.
