@@ -34,3 +34,5 @@ Công cụ miễn phí chạy trực tiếp trên Windows giúp bạn kiểm tra
 ---
 
 *Phát triển phi thương mại bởi **Ketxu's Tools** nhằm hỗ trợ cộng đồng nâng cao an toàn thông tin cá nhân.*
+
+## Link quét check VirusTotal : https://www.virustotal.com/gui/file/66d37c2eaaa4d68084a6c025feb9b141fa81841d3bf093405af37adbd9f8a5ac?nocache=1
